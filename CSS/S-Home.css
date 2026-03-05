@@ -1,0 +1,26 @@
+body{
+    font-family: Arial, sans-serif;
+    display: flexbox;
+    background-color: antiquewhite;
+
+}
+
+.BotoesH{
+    padding: 20px;
+    width:fit-content;
+    justify-self: right;
+    text-align: right;
+    display: flexbox;
+    border-radius: 10px;
+    background-color: rgb(77, 47, 231);
+    word-spacing: 3cm;
+}
+
+a{
+    color: white;
+    font-weight: bold;
+    padding: 60px;
+    padding-right: 15px;
+    padding-left: 15px;
+    text-decoration: none;
+}
